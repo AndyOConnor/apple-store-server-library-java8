@@ -14,16 +14,15 @@ The Java server library for the [App Store Server API](https://developer.apple.c
 
 ### Gradle
 ```groovy
-implementation 'com.apple.itunes.storekit:app-store-server-library:3.5.0'
-
+implementation 'io.github.andyoconnor:app-store-server-library-java8:3.5.2-RELEASE'
 ```
 
 ### Maven
 ```xml
 <dependency>
-    <groupId>com.apple.itunes.storekit</groupId>
-    <artifactId>app-store-server-library</artifactId>
-    <version>3.5.0</version>
+    <groupId>io.github.andyoconnor</groupId>
+    <artifactId>app-store-server-library-java8</artifactId>
+    <version>3.5.2-RELEASE</version>
 </dependency>
 ```
 
